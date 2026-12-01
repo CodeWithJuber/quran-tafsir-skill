@@ -1,0 +1,23 @@
+# Private/imported source material and derived religious corpus
+work/
+corpus/*
+!corpus/.gitkeep
+references/surahs/
+references/surah-index.md
+
+# Local Python/build artifacts
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.skill
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+
+# Editor/OS files
+.DS_Store
+.idea/
+.vscode/
